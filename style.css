@@ -72,7 +72,7 @@ section {
 }
 
 #hero {
-    background: linear-gradient(rgba(44, 62, 80, 0.7 ), rgba(44, 62, 80, 0.7 )), url(imges/16402031919_6ecdd007f5_b.jpg);
+    background: linear-gradient(rgba(44, 62, 80, 0.7 ), rgba(44, 62, 80, 0.7 )), url(16402031919_6ecdd007f5_b.jpg);
     height: 100vh;
     background-size: cover;
     background-position: center;
@@ -387,4 +387,5 @@ footer {
     .footer-logo, .footer-links, .footer-contact {
         margin-bottom: 30px;
     }
+
 }
